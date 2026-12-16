@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <!-- Nenhum recurso externo: tudo (fontes, imagens, scripts) é carregado desta pasta. -->
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>Retrospectiva 2026 | Para responder em casa</title>
+  <meta name="description" content="Um olhar para o que vivi, quem me tornei e o que desejo construir.">
+  <meta name="theme-color" content="#7A3E1D">
+  <link rel="icon" href="marca/simbolo-musgo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos/base.css?v=3n">
+  <link rel="stylesheet" href="estilos/tema-marrom.css?v=3n">
+</head>
+<body class="sem-moldura">
+  <div id="fundo" aria-hidden="true"></div>
+  <header class="topo">
+    <button type="button" class="marca" id="btInicio" aria-label="Página inicial">
+      <img src="marca/simbolo-musgo.svg" alt="">
+      <b>Retrospectiva 2026</b>
+    </button>
+    <span class="espaco"></span>
+    <span class="estado-salvo" id="estadoSalvo" aria-live="polite"></span>
+    <button type="button" class="bt-menu" id="btMenu" aria-controls="gaveta">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Capítulos</span>
+    </button>
+  </header>
+
+  <main id="palco"></main>
+
+  <nav class="navegacao" aria-label="Navegação entre telas">
+    <button type="button" class="bt bt-leve" id="btVoltar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Voltar</span>
+    </button>
+    <div class="onde" id="onde"></div>
+    <button type="button" class="bt bt-primario" id="btAvancar">
+      <span>Continuar</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </nav>
+
+  <div class="veu" id="veu"></div>
+  <aside class="gaveta" id="gaveta" aria-hidden="true" aria-label="Capítulos">
+    <div class="cab-gaveta">
+      <span class="rotulo" style="color:var(--terracota)">Capítulos</span>
+      <button type="button" class="bt-fechar" id="btFecharMenu" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <nav id="listaCapitulos"></nav>
+    <div class="rodape-gaveta">
+      <button type="button" class="bt-texto" id="mPdf">Exportar em PDF</button>
+      <button type="button" class="bt-texto" id="mArquivo">Baixar arquivo das respostas</button>
+      <button type="button" class="bt-texto" id="mModo">Salvar neste dispositivo</button>
+      <button type="button" class="bt-texto" id="mPrivacidade">Como minhas respostas são guardadas</button>
+      <button type="button" class="bt-texto" id="mApagar">Apagar todos os meus dados</button>
+    </div>
+  </aside>
+
+  <script>window.RT_VERSAO = 'paciente';</script>
+  <script src="js/simbolo.js?v=3n"></script>
+  <script src="js/conteudo.js?v=3n"></script>
+  <script src="js/nucleo.js?v=3n"></script>
+  <script src="js/telas.js?v=3n"></script>
+  <script src="js/roda.js?v=3n"></script>
+  <script src="js/metas.js?v=3n"></script>
+  <script src="js/impressao.js?v=3n"></script>
+  <script src="js/app.js?v=3n"></script>
+</body>
+</html>
